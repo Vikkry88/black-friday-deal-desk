@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1-deals.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "2-deal.jpg",
+    "path": "#/deal/airpods-pro-3-walmart",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "3-filtered.jpg",
+    "path": "#/?cat=TVs&min=40",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  {
+    "file": "4-phone.jpg",
+    "path": "#/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]

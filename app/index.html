@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Deal Desk — Black Friday 2026</title>
+<meta name="description" content="65 real Black Friday and Cyber Monday deals, checked 27 Nov 2026, each with its store, sale price, usual price and an honest verdict on whether it is really a deal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8102e'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='bold' fill='white' text-anchor='middle'%3E$%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <div class="brand"><span class="brand-mark">$</span><span class="brand-name">The Deal Desk</span></div>
+    <p class="tagline">Black Friday 2026 · 65 real deals, checked today — and an honest verdict on each one</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<section class="controls" id="controls" aria-label="Search and filter deals">
+  <div class="ctl-row">
+    <input type="search" id="q" placeholder="Search deals — try “AirPods”, “OLED”, “LEGO”…" aria-label="Search deals" autocomplete="off">
+    <select id="sort-sel" aria-label="Sort deals"></select>
+  </div>
+  <div class="ctl-row chips" id="cat-chips"></div>
+  <div class="ctl-row">
+    <label class="ctl-label" for="store-sel">Store:</label>
+    <select id="store-sel" aria-label="Filter by store"></select>
+    <label class="ctl-label" for="pct-sel">Discount:</label>
+    <select id="pct-sel" aria-label="Minimum discount"></select>
+    <label class="real-only"><input type="checkbox" id="real-only"> Real deals only <span class="hint">(hides routine &amp; weak deals)</span></label>
+  </div>
+  <p class="checked" id="checked-line"></p>
+</section>
+<main id="app"></main>
+<footer>
+  <h2>How we check every price</h2>
+  <p>Every deal on this board was found and checked by the agent that built this site on 27 Nov 2026, reading the price in the store's own Black Friday release or in a deals source that names the store. Each card shows the source and the check time. The discount is always computed from the two prices shown — never typed in. Nothing here is a placeholder.</p>
+  <h2>What the verdict means</h2>
+  <ul class="legend">
+    <li><span class="verdict v-newlow"><span class="v-label">NEW LOW</span></span> — the lowest price yet for this product, as far as the source can tell.</li>
+    <li><span class="verdict v-strong"><span class="v-label">STRONG DEAL</span></span> — a genuinely big cut: 20% or more off, or hundreds of dollars saved.</li>
+    <li><span class="verdict v-routine"><span class="v-label">ROUTINE SALE</span></span> — a small or familiar cut; the product goes on sale like this often.</li>
+    <li><span class="verdict v-inflated"><span class="v-label">WEAK DEAL</span></span> — the saving is mostly a raised list price, or there is no price cut at all.</li>
+  </ul>
+  <h2>Sale windows</h2>
+  <p class="windows" id="sale-windows"></p>
+  <p class="fine">Prices change fast on Black Friday — the store link on each card opens the product at that store, so check the live price before you buy. Cyber Monday is 30 Nov 2026. This site runs entirely from its own files and makes no network request.</p>
+</footer>
+</body>
+</html>
